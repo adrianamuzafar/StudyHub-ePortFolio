@@ -98,12 +98,87 @@
 
 <section class="section journey-section" id="journey">
   <div class="section-heading"><p class="eyebrow">04 / REFLECTION</p><h2>What this learning journey<br>has taught me.</h2></div>
-  <div class="journey-content">
-    <div class="quote-mark">“</div>
-    <div><p class="journey-lead">At the beginning, mobile application development felt like many separate parts. Through the labs and projects, I started to understand how the interface, navigation, data and device features work together.</p>
-    <p>Some tasks required testing and correcting mistakes before the app behaved as expected. Working through those issues taught me to be patient, check each part carefully and learn from the results. Developing StudyHub also helped me see how technology can support learning in a practical way.</p>
-    <p>Moving forward, I want to continue improving my programming skills and become more confident in designing and developing applications that solve real problems.</p></div>
-  </div>
+  <p>
+Throughout Labs 1–5 and Projects 1–2, I developed my understanding of
+mobile application development step by step. StudyHub started as a simple
+learning interface and gradually developed into an application with
+multiple screens, navigation, local data storage, online resources and
+additional device features. Although I was able to complete the required
+features, the development process involved several challenges that
+required testing, debugging and making corrections.
+</p>
+
+<p>
+One of the challenges I faced during Project 2 was integrating Firebase
+Firestore into StudyHub. Initially, I had difficulties getting the
+application connected properly to my Firebase project. I needed to check
+the placement of the <code>google-services.json</code> file and make sure
+the Gradle configuration was correct. Even after connecting Firebase,
+I encountered an issue when retrieving community posts because the
+<code>createdAt</code> field in Firestore used a Timestamp format,
+while my application was expecting a different data type. This caused
+problems when displaying the retrieved data. I solved this by changing
+the data type in my CommunityPost model to Firebase Timestamp and
+assigning <code>Timestamp.now()</code> when creating a new post. After
+making these changes, I tested the feature again and confirmed that
+study tips could be shared and displayed correctly.
+</p>
+
+<p>
+Another challenge was integrating the Open Library API using Retrofit.
+I had to understand how the API request worked, how search keywords were
+passed through query parameters and how the returned book information
+was displayed in the application. I tested the search feature using
+different subjects to check whether the results were retrieved correctly.
+This helped me understand that connecting an API is not only about
+sending a request, but also about handling the response and displaying
+the information in a useful way for users.
+</p>
+
+<p>
+For the Room Database implementation, I learned how different components
+work together to manage locally stored study activities. I worked with
+Entity, DAO, Database and Repository components to organize the data
+and provide operations for inserting and retrieving study activities.
+Testing this feature helped me understand how information can remain
+available even after navigating between screens, instead of relying
+only on temporary interface data.
+</p>
+
+<p>
+I also worked on implementing the camera feature using the Android
+Activity Result API. One thing I learned was that testing device-related
+features in an emulator requires checking whether the emulator supports
+the required functionality. I tested the camera by launching it,
+capturing an image and checking that the application could respond
+after the image was captured. This gave me a better understanding of
+how an Android application can interact with device hardware.
+</p>
+
+<p>
+Besides Project 2, the earlier labs also helped me build the foundation
+needed for the complete application. I learned how to arrange interface
+elements using layouts such as Column and Row, handle user interaction
+using buttons and text fields, manage changing values using
+remember and mutableStateOf, and apply consistent theming through
+Material Design. I also learned how navigation allows information
+to move between different screens. These concepts became especially
+important when combining the features into StudyHub.
+</p>
+
+<p>
+Overall, one important lesson I gained from this course is that
+developing an application involves more than writing code. A feature
+may appear correct on the screen but still have problems when saving
+data, retrieving information or connecting to an external service.
+I learned to test each feature individually, read error messages,
+identify the source of a problem and make corrections before testing
+the complete application again. Although some issues took time to
+understand, solving them improved my confidence and problem-solving
+skills. Moving forward, I hope to apply these experiences to develop
+more reliable and useful applications that can support real learning
+needs and contribute to SDG 4: Quality Education.
+</p>
 </section>
 
 <section class="section skills-section" id="skills">
